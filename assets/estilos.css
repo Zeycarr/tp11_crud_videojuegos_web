@@ -1,0 +1,16 @@
+:root {
+    --tinta: #17243b;
+    --fondo: #f4f7fb;
+    --acento: #7257e8;
+}
+
+body { background: var(--fondo); color: var(--tinta); }
+.barra { background: linear-gradient(110deg, #182747, #352a69); }
+.barra .navbar-brand { letter-spacing: -.02em; }
+.filtro, .tabla-card { border: 1px solid #e3e9f2; border-radius: 1rem; box-shadow: 0 8px 28px rgb(27 42 73 / 5%); }
+.form-control, .form-select { border-color: #dbe2ee; min-height: 42px; }
+.btn-primary { --bs-btn-bg: var(--acento); --bs-btn-border-color: var(--acento); --bs-btn-hover-bg: #6046d1; --bs-btn-hover-border-color: #6046d1; }
+.table thead th { background: #f8f9fc; color: #65718a; font-size: .76rem; font-weight: 700; letter-spacing: .055em; padding: 1rem .9rem; text-transform: uppercase; white-space: nowrap; }
+.table tbody td { padding: .9rem; }
+.edad { background: #eeeaff; color: #553fc1; }
+.tabla-card { overflow: hidden; }
