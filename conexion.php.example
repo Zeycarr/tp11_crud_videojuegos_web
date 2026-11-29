@@ -1,0 +1,16 @@
+<?php
+// Copiar a conexion.php para una configuración manual. No agregar credenciales reales al repositorio.
+$host = '127.0.0.1';
+$puerto = '3306';
+$base = 'catalogo_videojuegos';
+$usuario = 'root';
+$clave = ''; // Completar solo en el equipo local; no subir contraseñas reales.
+
+$pdo = new PDO(
+    "mysql:host={$host};port={$puerto};dbname={$base};charset=utf8mb4",
+    $usuario,
+    $clave,
+    [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+     PDO::ATTR_EMULATE_PREPARES => false]
+);
